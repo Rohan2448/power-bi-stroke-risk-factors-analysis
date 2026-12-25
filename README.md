@@ -7,7 +7,7 @@ An interactive Power BI report that explores how stroke prevalence varies by age
 > [!TIP]
 > **▶️ Play the video for a quick tour of the report**
 
-[DRAG THE .MP4 HERE WHEN EDITING ON GITHUB]
+https://github.com/user-attachments/assets/9220636d-78b7-4b43-8105-a8461d890a19
 
 ## Project overview
 Stroke is one of the leading causes of death and long-term disability. This project analyses survey responses from 319,795 US adults to understand which groups report the highest stroke prevalence. It answers questions such as:
