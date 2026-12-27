@@ -2,7 +2,7 @@
 
 An interactive Power BI report that explores how stroke prevalence varies by age, diabetes status, BMI, ethnic group and existing health conditions, using the CDC's 2020 health survey of US adults.
 
-**[View the live report](https://app.powerbi.com/view?r=eyJrIjoiYjA2NjZmZTItNTdlNS00MjJhLTg1YjAtODBlZmJmZGIyNjlmIiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
+**[View the live report](https://app.powerbi.com/view?r=eyJrIjoiZGU2YTE3Y2QtNTkxNC00ZWM0LWE3Y2EtMDM5YmVhMDdmOWJkIiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
 
 > [!TIP]
 > **▶️ Play the video for a quick tour of the report**
